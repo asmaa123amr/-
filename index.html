@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة الدعم الشامل - لذوي الاحتياجات الخاصة</title>
+    
+    <!-- وصف الموقع لمحركات البحث وقارئات الشاشة -->
+    <meta name="description" content="منصة متكاملة تقدم خدمات ومعلومات مخصصة لذوي الاحتياجات الخاصة وأسرهم، مع مراعاة معايير الوصول الشامل">
+    <meta name="keywords" content="ذوي الاحتياجات الخاصة, إعاقة, دعم, خدمات, accessibility">
+    
+    <!-- رابط الخطوط والأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- زر تخطي التنقل - مهم جداً لمستخدمي قارئات الشاشة -->
+    <a href="#main-content" class="skip-link">تخطى إلى المحتوى الرئيسي</a>
+
+    <!-- ===== شريط أدوات الوصول الشامل ===== -->
+    <div class="accessibility-toolbar" role="region" aria-label="أدوات سهولة الوصول">
+        <div class="toolbar-buttons">
+            <button id="increase-font" class="toolbar-btn" aria-label="تكبير حجم الخط">
+                <i class="fas fa-search-plus" aria-hidden="true"></i> تكبير
+            </button>
+            <button id="decrease-font" class="toolbar-btn" aria-label="تصغير حجم الخط">
+                <i class="fas fa-search-minus" aria-hidden="true"></i> تصغير
+            </button>
+            <button id="high-contrast" class="toolbar-btn" aria-label="تبديل وضع التباين العالي">
+                <i class="fas fa-adjust" aria-hidden="true"></i> تباين عالي
+            </button>
+            <button id="read-mode" class="toolbar-btn" aria-label="تفعيل وضع القراءة المبسطة">
+                <i class="fas fa-book-reader" aria-hidden="true"></i> قراءة مبسطة
+            </button>
+            <button id="listen-page" class="toolbar-btn" aria-label="استماع للمحتوى">
+                <i class="fas fa-volume-up" aria-hidden="true"></i> استماع
+            </button>
+        </div>
+    </div>
+
+    <!-- ===== الرأس وقائمة التنقل ===== -->
+    <header>
+        <nav aria-label="القائمة الرئيسية">
+            <div class="logo">
+                <a href="index.html" aria-label="الصفحة الرئيسية">
+                    <i class="fas fa-hand-holding-heart" aria-hidden="true"></i>
+                    منصة الدعم
+                </a>
+            </div>
+            
+            <!-- زر القائمة للجوال -->
+            <button class="mobile-menu-btn" aria-label="فتح القائمة" aria-expanded="false">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+                <li><a href="about.html">عن المنصة</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="resources.html">الموارد</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== المحتوى الرئيسي ===== -->
+    <main id="main-content">
+        
+        <!-- قسم البطل (Hero Section) -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="hero-content">
+                <h1 id="hero-heading">معاً نحو حياة أكثر استقلالية وكرامة</h1>
+                <p class="hero-subtitle">منصة متكاملة تراعي احتياجات الجميع، نقدم خدمات ومعلومات مخصصة لذوي الاحتياجات الخاصة وأسرهم</p>
+                
+                <!-- زر استماع للقسم -->
+                <button class="listen-section-btn" data-target="hero-heading">
+                    <i class="fas fa-headphones" aria-hidden="true"></i>
+                    استمع للعنوان
+                </button>
+                
+                <div class="hero-buttons">
+                    <a href="services.html" class="cta-button primary">اكتشف خدماتنا</a>
+                    <a href="about.html" class="cta-button secondary">تعرف علينا</a>
+                </div>
+            </div>
+            
+            <!-- صورة معبرة مع وصف دقيق -->
+            <div class="hero-image" role="img" aria-label="صورة تعبر عن الدعم والتمكين">
+                <i class="fas fa-people-arrows" aria-hidden="true"></i>
+            </div>
+        </section>
+
+        <!-- قسم الإحصائيات السريعة -->
+        <section class="stats-section" aria-labelledby="stats-heading">
+            <h2 id="stats-heading" class="visually-hidden">إحصائيات سريعة</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number" aria-label="أكثر من ١٠٠٠ مستفيد">١٠٠٠+</span>
+                    <span class="stat-label">مستفيد</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" aria-label="أكثر من ٥٠ خدمة">٥٠+</span>
+                    <span class="stat-label">خدمة متكاملة</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" aria-label="فريق دعم من ٣٠ متخصص">٣٠</span>
+                    <span class="stat-label">متخصص دعم</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" aria-label="على مدار ٢٤ ساعة">٢٤/٧</span>
+                    <span class="stat-label">دعم متواصل</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الميزات والخدمات -->
+        <section class="features" aria-labelledby="features-heading">
+            <h2 id="features-heading" class="section-title">لماذا منصتنا هي الخيار الأمثل؟</h2>
+            
+            <div class="features-grid">
+                <!-- بطاقة 1 -->
+                <article class="feature-card" tabindex="0">
+                    <div class="feature-icon">
+                        <i class="fas fa-universal-access" aria-hidden="true"></i>
+                    </div>
+                    <h3>سهولة الوصول الشامل</h3>
+                    <p>تصميم متوافق مع جميع المعايير العالمية WCAG 2.1 لإتاحة الاستخدام للجميع بغض النظر عن الإعاقة</p>
+                    
+                    <!-- شرح إضافي بلغة الإشارة (فيديو) -->
+                    <div class="sign-language-hint">
+                        <button class="show-sign-btn" data-target="feature1">
+                            <i class="fas fa-sign-language" aria-hidden="true"></i>
+                            بلغة الإشارة
+                        </button>
+                    </div>
+                </article>
+
+                <!-- بطاقة 2 -->
+                <article class="feature-card" tabindex="0">
+                    <div class="feature-icon">
+                        <i class="fas fa-hands-helping" aria-hidden="true"></i>
+                    </div>
+                    <h3>دعم متكامل ٢٤/٧</h3>
+                    <p>فريق متخصص لدعمك في كل خطوة عبر الدردشة النصية، المرئية، ولغة الإشارة على مدار الساعة</p>
+                    <div class="sign-language-hint">
+                        <button class="show-sign-btn" data-target="feature2">
+                            <i class="fas fa-sign-language" aria-hidden="true"></i>
+                            بلغة الإشارة
+                        </button>
+                    </div>
+                </article>
+
+                <!-- بطاقة 3 -->
+                <article class="feature-card" tabindex="0">
+                    <div class="feature-icon">
+                        <i class="fas fa-video" aria-hidden="true"></i>
+                    </div>
+                    <h3>محتوى بلغة الإشارة</h3>
+                    <p>جميع خدماتنا مدعومة بفيديوهات تفسيرية بلغة الإشارة العربية الموحدة وترجمة نصية دقيقة</p>
+                    <div class="sign-language-hint">
+                        <button class="show-sign-btn" data-target="feature3">
+                            <i class="fas fa-sign-language" aria-hidden="true"></i>
+                            بلغة الإشارة
+                        </button>
+                    </div>
+                </article>
+
+                <!-- بطاقة 4 -->
+                <article class="feature-card" tabindex="0">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain" aria-hidden="true"></i>
+                    </div>
+                    <h3>وضع القراءة المبسطة</h3>
+                    <p>نصوص مبسطة مع دعم الصور التوضيحية لمن لديهم صعوبات في التعلم أو الإعاقات الذهنية</p>
+                    <div class="sign-language-hint">
+                        <button class="show-sign-btn" data-target="feature4">
+                            <i class="fas fa-sign-language" aria-hidden="true"></i>
+                            بلغة الإشارة
+                        </button>
+                    </div>
+                </article>
+
+                <!-- بطاقة 5 -->
+                <article class="feature-card" tabindex="0">
+                    <div class="feature-icon">
+                        <i class="fas fa-wheelchair" aria-hidden="true"></i>
+                    </div>
+                    <h3>دليل الأماكن المجهزة</h3>
+                    <p>دليل شامل لأقرب الأماكن المجهزة لذوي الاحتياجات الخاصة (مستشفيات، مطاعم، مراكز ترفيه)</p>
+                    <div class="sign-language-hint">
+                        <button class="show-sign-btn" data-target="feature5">
+                            <i class="fas fa-sign-language" aria-hidden="true"></i>
+                            بلغة الإشارة
+                        </button>
+                    </div>
+                </article>
+
+                <!-- بطاقة 6 -->
+                <article class="feature-card" tabindex="0">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                    </div>
+                    <h3>منصة تعليمية تفاعلية</h3>
+                    <p>دورات وورش عمل تفاعلية مصممة خصيصاً لتطوير المهارات الحياتية والمهنية</p>
+                    <div class="sign-language-hint">
+                        <button class="show-sign-btn" data-target="feature6">
+                            <i class="fas fa-sign-language" aria-hidden="true"></i>
+                            بلغة الإشارة
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- قسم الفيديو بلغة الإشارة -->
+        <section class="video-section" aria-labelledby="video-heading">
+            <h2 id="video-heading" class="section-title">شرح خدماتنا بلغة الإشارة</h2>
+            
+            <div class="video-container">
+                <!-- فيديو توضيحي مع ترجمة -->
+                <video controls poster="assets/video-thumbnail.jpg" aria-describedby="video-desc">
+                    <source src="#" type="video/mp4">
+                    <track kind="subtitles" src="#" srclang="ar" label="العربية">
+                    <track kind="captions" src="#" srclang="ar" label="وصف صوتي">
+                    <p>متصفحك لا يدعم تشغيل الفيديو. يمكنك <a href="#">تحميل الفيديو</a> أو مشاهدة <a href="#">النص البديل</a></p>
+                </video>
+                
+                <div id="video-desc" class="video-description">
+                    <p>فيديو تعريفي لمنصة الدعم الشامل بلغة الإشارة العربية. يشرح الفيديو كيفية التسجيل والاستفادة من الخدمات.</p>
+                </div>
+                
+                <!-- أزرار التحكم الإضافية -->
+                <div class="video-controls">
+                    <button class="video-btn" aria-label="تشغيل/إيقاف">
+                        <i class="fas fa-play" aria-hidden="true"></i>
+                    </button>
+                    <button class="video-btn" aria-label="تكبير الشاشة">
+                        <i class="fas fa-expand" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم آخر الأخبار والأحداث -->
+        <section class="news-section" aria-labelledby="news-heading">
+            <h2 id="news-heading" class="section-title">آخر الأخبار والفعاليات</h2>
+            
+            <div class="news-grid">
+                <article class="news-card">
+                    <time datetime="2024-12-15" class="news-date">١٥ ديسمبر ٢٠٢٤</time>
+                    <h3>ورشة عمل مجانية: كيفية استخدام التكنولوجيا المساعدة</h3>
+                    <p>انضموا إلينا في ورشة عمل تفاعلية عن أحدث التقنيات المساعدة لذوي الاحتياجات الخاصة</p>
+                    <a href="#" class="read-more" aria-label="اقرأ المزيد عن ورشة التكنولوجيا المساعدة">
+                        اقرأ المزيد <i class="fas fa-arrow-left" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <article class="news-card">
+                    <time datetime="2024-12-20" class="news-date">٢٠ ديسمبر ٢٠٢٤</time>
+                    <h3>إطلاق دليل المطاعم المجهزة لذوي الاحتياجات الخاصة</h3>
+                    <p>دليل شامل يضم أكثر من ١٠٠ مطعم ومقهى مجهز لاستقبال الجميع بكرامة</p>
+                    <a href="#" class="read-more" aria-label="اقرأ المزيد عن دليل المطاعم">
+                        اقرأ المزيد <i class="fas fa-arrow-left" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <article class="news-card">
+                    <time datetime="2024-12-25" class="news-date">٢٥ ديسمبر ٢٠٢٤</time>
+                    <h3>ندوة عبر الإنترنت: حقوق ذوي الاحتياجات الخاصة في العمل</h3>
+                    <p>ندوة مجانية مع نخبة من المحامين والمختصين في حقوق الإعاقة</p>
+                    <a href="#" class="read-more" aria-label="اقرأ المزيد عن ندوة حقوق العمل">
+                        اقرأ المزيد <i class="fas fa-arrow-left" aria-hidden="true"></i>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- قسم التواصل السريع -->
+        <section class="quick-contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading" class="section-title">تواصل معنا مباشرة</h2>
+            
+            <div class="contact-options">
+                <a href="#" class="contact-option" aria-label="دردشة نصية">
+                    <i class="fas fa-comment-dots" aria-hidden="true"></i>
+                    <span>دردشة نصية</span>
+                </a>
+                <a href="#" class="contact-option" aria-label="دردشة فيديو بلغة الإشارة">
+                    <i class="fas fa-video" aria-hidden="true"></i>
+                    <span>دردشة فيديو</span>
+                </a>
+                <a href="#" class="contact-option" aria-label="البريد الإلكتروني">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    <span>بريد إلكتروني</span>
+                </a>
+                <a href="#" class="contact-option" aria-label="واتساب">
+                    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                    <span>واتساب</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== تذييل الصفحة ===== -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>منصة الدعم الشامل</h3>
+                <p>نحو مجتمع شامل ومتاح للجميع</p>
+                
+                <!-- روابط سريعة للوحة الوصول -->
+                <div class="footer-accessibility">
+                    <a href="#" id="footer-contrast">تباين عالي</a>
+                    <a href="#" id="footer-readmode">قراءة مبسطة</a>
+                    <a href="#" id="footer-sitemap">خريطة الموقع</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>روابط مهمة</h3>
+                <ul>
+                    <li><a href="about.html">عن المنصة</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="resources.html">الموارد</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>تابعنا على</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="تويتر"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="يوتيوب"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="انستغرام"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>تقييم الوصول</h3>
+                <div class="accessibility-rating" aria-label="تقييم الموقع في إتاحة الوصول: ٩٨٪">
+                    <span>مستوى الوصول:</span>
+                    <div class="rating-bar">
+                        <div class="rating-fill" style="width: 98%"></div>
+                    </div>
+                    <span>٩٨٪</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© ٢٠٢٤ منصة الدعم الشامل. جميع الحقوق محفوظة.</p>
+            <p>تم تصميم هذا الموقع وفق معايير الوصول الشامل WCAG 2.1 AA</p>
+        </div>
+    </footer>
+
+    <!-- نافذة منبثقة للشرح بلغة الإشارة (تظهر عند الضغط على أزرار الإشارة) -->
+    <div class="sign-modal" id="sign-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">شرح بلغة الإشارة</h3>
+                <button class="modal-close" aria-label="إغلاق">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <!-- فيديو الإشارة سيتم تحميله ديناميكياً -->
+                <div class="modal-video-placeholder">
+                    <i class="fas fa-video" aria-hidden="true"></i>
+                    <p>جاري تحميل فيديو الإشارة...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكريبت -->
+    <script src="js/main.js"></script>
+</body>
+</html>
